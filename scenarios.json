@@ -1,0 +1,54 @@
+{
+  "method": "EphemerisRiseSet",
+  "scenarios": {
+    "dawn-hike": {
+      "question": "When is sunrise in Dallas on the chosen day?",
+      "read": "Read the event time in UTC and convert it to local time for the trip.",
+      "show": [
+        "object",
+        "eventType",
+        "event"
+      ],
+      "parameters": {
+        "time": "2024-04-08T00:00:00Z",
+        "objectName": "Sun",
+        "latitude": 32.78,
+        "longitude": -96.8,
+        "eventType": "Rise",
+        "convention": "Apparent"
+      }
+    },
+    "evening-photo": {
+      "question": "When does the Sun set for an evening photo?",
+      "read": "Use event to find the sunset after the given starting time.",
+      "show": [
+        "eventType",
+        "event"
+      ],
+      "parameters": {
+        "time": "2024-04-08T00:00:00Z",
+        "objectName": "Sun",
+        "latitude": 32.78,
+        "longitude": -96.8,
+        "eventType": "Set",
+        "convention": "Apparent"
+      }
+    },
+    "civil-dawn": {
+      "question": "When does civil twilight start before sunrise?",
+      "read": "Compare its event time with the dawn-hike result.",
+      "show": [
+        "eventType",
+        "event"
+      ],
+      "parameters": {
+        "time": "2024-04-08T00:00:00Z",
+        "objectName": "Sun",
+        "latitude": 32.78,
+        "longitude": -96.8,
+        "eventType": "Rise",
+        "convention": "CivilTwilight"
+      }
+    }
+  }
+}
