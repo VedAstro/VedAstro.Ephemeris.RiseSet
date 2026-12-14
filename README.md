@@ -6,6 +6,16 @@ Plan a dawn hike, a sunset photo, or a daytime observation. Find sunrise, sunset
 
 **[Try the API builder ↗](https://vedastro.org/Swiss-Ephemeris-Sunrise-Sunset-Twilight-Times-Free-API-Builder.html)** · [Pick a scenario](#-pick-a-scenario) · [Run an example](#-run-an-example) · [Read a result](#-read-a-result)
 
+## When does a usable observing window begin?
+
+Sunset and the end of twilight answer different questions. Civil, nautical and astronomical twilight end in the evening when the Sun’s center reaches 6°, 12° and 18° below the horizon respectively. An observer planning to see faint objects may need a later start than a photographer planning a twilight exposure. [U.S. Naval Observatory definitions of rise, set and twilight](https://aa.usno.navy.mil/faq/RST_defs).
+
+### Planning one night at one site
+
+Request evening astronomical twilight for the Sun, then request the target’s set time at the same site. Compare the UTC dates as well as the clock times when the window crosses midnight. At high latitudes the Sun may never reach the selected depression during the search.
+
+For a production integration, see [API pricing and key purchase options](https://vedastro.org/Developer-API-Pricing.html).
+
 ## 🚀 Run an example
 
 Clone this repo, then run either set of commands from its root. The examples use the official SDKs and work on the public free tier. Pick any scenario name from the list below.
